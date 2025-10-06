@@ -1,0 +1,18 @@
+{
+  "LLM": {
+    "FREE_MODELS": [
+      {"name": "mistralai/mistral-7b-instruct:free", "origin": "France", "size": "7B"},
+      {"name": "google/gemma-2-9b-it:free", "origin": "USA", "size": "9B"},
+      {"name": "meta-llama/llama-3.3-70b-instruct:free", "origin": "USA", "size": "70B"},
+      {"name": "qwen/qwen-2.5-coder-32b-instruct", "origin": "China", "size": "32B"},
+      {"name": "google/gemini-2.0-flash-exp:free", "origin": "USA", "size": "Unknown"},
+      {"name": "deepseek/deepseek-chat-v3-0324:free", "origin": "China", "size": "Unknown"},
+      {"name": "nousresearch/hermes-3-llama-3.1-8b:free", "origin": "USA", "size": "8B"},
+      {"name": "liquid/lfm-40b:free", "origin": "USA", "size": "40B"}
+    ],
+    "PAY_MODELS": [
+        {"name": "prueba1", "origin": "France", "size": "7B"}
+    ]
+  },
+  "TRANSFORMERS": {}
+}

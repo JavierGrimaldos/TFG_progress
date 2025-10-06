@@ -1,0 +1,42 @@
+[
+  {
+    "model_name": "mistralai/mistral-7b-instruct:free",
+    "response": " ",
+    "timestamp": "2025-10-05T11:32:40.297579"
+  },
+  {
+    "model_name": "google/gemma-2-9b-it:free",
+    "response": "## Cómo hacer un huevo frito perfecto:\n\n**Ingredientes:**\n\n* 1 huevo fresco\n* 1 cucharada de aceite vegetal (de oliva, canola, etc.)\n* Sal y pimienta al gusto\n\n**Instrucciones:**\n\n1. **Calienta el aceite:** En una sartén pequeña o mediana, calienta el aceite a fuego medio-bajo. El aceite debe estar caliente pero no humeante.\n2. **Rompe el huevo:** Rompe el huevo en un tazón pequeño para asegurarte de que no haya trozos de cáscara.\n3. **Agrega el huevo a la sartén:** Con cuidado, vierte el huevo en la sartén caliente.\n4. **Cocina el huevo:** Cocina el huevo durante 2-3 minutos, o hasta que la clara esté cuajada y la yema esté a tu gusto (suave, medio o cocida).\n5. **Sazona:** Sazona el huevo con sal y pimienta al gusto.\n6. **Sirve:** Retira el huevo de la sartén con una espátula y sírvelo inmediatamente.\n\n**Consejos para un huevo frito perfecto:**\n\n* **Usa huevos frescos:** Los huevos frescos tienen claras más firmes que los huevos viejos.\n* **No cocines el huevo a fuego alto:** El fuego alto hará que la clara se queme antes de que la yema esté cocida.\n* **No muevas el huevo:** Deja que el huevo se cocine sin moverlo para que la clara se forme correctamente.\n* **Usa una sartén antiadherente:** Una sartén antiadherente hará que sea más fácil voltear el huevo.\n* **Experimenta con diferentes tipos de aceite:** El aceite de oliva virgen extra tiene un sabor más intenso, mientras que el aceite de canola es más neutro.\n\n**Variaciones:**\n\n* **Huevo frito con queso:** Agrega un poco de queso rallado sobre el huevo mientras se cocina.\n* **Huevo frito con jamón:** Agrega un trozo de jamón a la sartén junto con el huevo.\n* **Huevo frito con salsa:** Sirve el huevo con tu salsa favorita, como salsa picante, salsa holandesa o salsa de tomate.\n\n\n\n¡Buen provecho!",
+    "timestamp": "2025-10-05T11:32:50.560742"
+  },
+  {
+    "model_name": "meta-llama/llama-3.3-70b-instruct:free",
+    "response": "Reuest failed: ",
+    "timestamp": "2025-10-05T11:37:36.646593"
+  },
+  {
+    "model_name": "qwen/qwen-2.5-coder-32b-instruct",
+    "response": "Error {'error': {'message': 'Key limit exceeded. Manage it using https://openrouter.ai/settings/keys', 'code': 403}}",
+    "timestamp": "2025-10-05T11:32:36.833405"
+  },
+  {
+    "model_name": "google/gemini-2.0-flash-exp:free",
+    "response": "¡Claro! Hacer un huevo frito es bastante sencillo. Aquí te dejo una guía paso a paso para que te quede perfecto:\n\n**Ingredientes y Utensilios:**\n\n*   1 o 2 huevos (dependiendo de cuántos quieras)\n*   1 cucharadita de aceite vegetal, mantequilla o aceite de oliva (la mantequilla le da un sabor más rico)\n*   Sal y pimienta al gusto\n*   Una sartén antiadherente\n*   Una espátula\n\n**Instrucciones:**\n\n1.  **Prepara la sartén:** Coloca la sartén a fuego medio-bajo. Agrega el aceite o la mantequilla y deja que se caliente. Si usas mantequilla, espera a que se derrita por completo y deje de burbujear, pero ten cuidado de que no se queme.\n\n2.  **Rompe el huevo:** Rompe el huevo en un tazón pequeño aparte. Esto te permite quitar cualquier pedazo de cáscara que pueda caer y te da más control al verterlo en la sartén.\n\n3.  **Vierte el huevo en la sartén:** Desliza suavemente el huevo desde el tazón hacia la sartén caliente.\n\n4.  **Cocina el huevo:**\n    *   **Para una yema líquida:** Cocina durante 2-3 minutos, o hasta que la clara esté blanca y firme, pero la yema aún esté líquida.\n    *   **Para una yema más cocida:** Cocina durante 4-5 minutos, o hasta que la yema comience a espesarse.\n    *   **Para una yema completamente cocida:** Cocina durante más tiempo, volteando el huevo con la espátula para cocinar ambos lados.\n\n5.  **Sazona:** Espolvorea sal y pimienta al gusto sobre el huevo mientras se cocina.\n\n6.  **Retira el huevo de la sartén:** Con cuidado, desliza la espátula debajo del huevo y levántalo para colocarlo en un plato.\n\n7.  **Sirve:** Sirve inmediatamente. El huevo frito es delicioso solo, sobre tostadas, en sándwiches, o como acompañamiento de muchos platos.\n\n**Consejos Adicionales:**\n\n*   **Fuego bajo:** Cocinar a fuego bajo ayuda a que la clara se cocine de manera uniforme sin quemar la parte inferior.\n*   **Tapa la sartén (opcional):** Si quieres que la parte superior de la yema se cocine un poco más sin voltear el huevo, puedes tapar la sartén durante el último minuto de cocción.\n*   **Huevos frescos:** Los huevos más frescos tienden a tener una clara más firme y una yema más redonda.\n*   **No sobrecargues la sartén:** Si estás cocinando varios huevos, asegúrate de que haya suficiente espacio entre ellos para que se cocinen de manera uniforme.\n\n¡Espero que esta guía te sea útil! ¡Disfruta de tu huevo frito!\n",
+    "timestamp": "2025-10-05T11:32:41.948486"
+  },
+  {
+    "model_name": "deepseek/deepseek-chat-v3-0324:free",
+    "response": "Error {'error': {'message': 'Provider returned error', 'code': 429, 'metadata': {'raw': 'deepseek/deepseek-chat-v3-0324:free is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations', 'provider_name': 'Chutes'}}, 'user_id': 'user_33CVzAEl7Ytb89IMUgkpghAip6v'}",
+    "timestamp": "2025-10-05T11:32:37.154592"
+  },
+  {
+    "model_name": "nousresearch/hermes-3-llama-3.1-8b:free",
+    "response": "Error {'error': {'message': 'nousresearch/hermes-3-llama-3.1-8b:free is not a valid model ID', 'code': 400}, 'user_id': 'user_33CVzAEl7Ytb89IMUgkpghAip6v'}",
+    "timestamp": "2025-10-05T11:32:36.685364"
+  },
+  {
+    "model_name": "liquid/lfm-40b:free",
+    "response": "Error {'error': {'message': 'No endpoints found for liquid/lfm-40b:free.', 'code': 404}, 'user_id': 'user_33CVzAEl7Ytb89IMUgkpghAip6v'}",
+    "timestamp": "2025-10-05T11:32:36.833502"
+  }
+]
